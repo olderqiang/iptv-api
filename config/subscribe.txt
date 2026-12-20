@@ -1,12 +1,8 @@
-# 这是订阅源列表，每行一个订阅地址
-# 支持设置UA：https://xxx.com/subscribe.m3u UA="xxx"
-# This is a list of subscription sources, with one subscription address per line
-# Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
-
-
-
-
+# 订阅源列表（每行一个订阅地址，公开源会变动，可自行替换为自己的订阅地址）
+https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u
+https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/itv.m3u
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Migu.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
-# This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
