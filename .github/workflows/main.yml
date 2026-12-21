@@ -118,6 +118,12 @@ jobs:
             --pages-destination pages-site \
             --pages-base-url "${{ steps.generate.outputs.pages_base_url }}"
           echo "final_file=$final_file" >> "$GITHUB_OUTPUT"
+      - name: Add custom Hubei CCTV playlists to Pages site
+        run: |
+          mkdir -p pages-site
+          curl -fsSL --retry 3 "https://raw.githubusercontent.com/olderqiang/iptv-hb/main/01_hubei_mobile_cctv_ws.m3u" -o pages-site/01_hubei_mobile_cctv_ws.m3u || true
+          curl -fsSL --retry 3 "https://raw.githubusercontent.com/olderqiang/iptv-hb/main/02_public_cctv_ws.m3u" -o pages-site/02_public_cctv_ws.m3u || true
+
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v4
